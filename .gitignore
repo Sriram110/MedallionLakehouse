@@ -1,0 +1,37 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & Environment
+.env
+.env.local
+*.pem
+*.key
+credentials.json
+token.json
+
+# Generated Data & Local Lakehouse Artifacts
+data/
+spark-warehouse/
+metastore_db/
+derby.log
+*.parquet
+*.delta
+*.crc
+
+# Local Windows Hadoop / Tools cache (if staged inside .tools/)
+.tools/
+
+# Logs & OS Artifacts
+*.log
+.DS_Store
+Thumbs.db
